@@ -1,4 +1,5 @@
 import Ejercicio.Calculadora;
+import Ejercicio.Figuras;
 import Ejercicio.Primos;
 
 public static void main(String[] args) {
@@ -23,7 +24,7 @@ public static void main(String[] args) {
                 Primos.ejecutar();
                 break;
             case 3:
-
+                Figuras.ejecutar();
                 break;
             case 4:
 
