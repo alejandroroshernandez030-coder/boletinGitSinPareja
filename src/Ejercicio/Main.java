@@ -1,4 +1,4 @@
-
+import Ejercicio.Figuras;
 
 public static void main(String[] args) {
     System.out.println("Práctica de Git: ejercicio 2");
@@ -22,7 +22,7 @@ public static void main(String[] args) {
 
                 break;
             case 3:
-
+                Figuras.ejecutar();
                 break;
             case 4:
 
