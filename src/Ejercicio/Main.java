@@ -1,4 +1,4 @@
-
+import Ejercicio.Calculadora;
 
 public static void main(String[] args) {
     System.out.println("Práctica de Git: ejercicio 2");
@@ -16,7 +16,7 @@ public static void main(String[] args) {
         opcion = sc.nextInt();
         switch (opcion) {
             case 1:
-
+                Calculadora.ejecutar();
                 break;
             case 2:
 
