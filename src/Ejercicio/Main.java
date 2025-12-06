@@ -1,4 +1,4 @@
-
+import Ejercicio.Primos;
 
 public static void main(String[] args) {
     System.out.println("Práctica de Git: ejercicio 2");
@@ -19,7 +19,7 @@ public static void main(String[] args) {
 
                 break;
             case 2:
-
+                Primos.ejecutar();
                 break;
             case 3:
 
